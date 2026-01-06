@@ -1,0 +1,136 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(25, 25, 94);
+    position: fixed;
+    width: 100%;
+}
+ul{
+    display: flex;
+    list-style: none;
+    padding: 15px;
+    margin-right: 15px;
+}
+a{
+    margin: 14px;
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+}
+a:hover{
+    background-color: rgb(185, 161, 23);
+}
+h1{
+    margin-left: 15px;
+    color: white;
+}
+span{
+    color: rgb(107, 92, 6);
+}
+.pp{
+    height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(facade.jpg);
+    background-size: cover;
+    background-position: center;
+    flex-direction: column;
+
+}
+.pp h1{
+    color: blue;
+    font-size: 50px;
+}
+.pp p{
+    font-size: 22px;
+    color: blue;
+}
+.gal{
+    height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    background-color: rgb(211, 209, 209);
+
+}
+.gal div{
+    width: 350px;
+    margin: 12px;
+}
+.gal img{
+    width: 100%;
+}
+.carte{
+    height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(228, 223, 223);
+}
+.carte div{
+    width: 300px;
+    margin: 20px;
+    border: 1px solid black;
+    padding: 12px;
+    border-radius: 20px;
+    background-color: rgb(201, 197, 197);
+}
+.carte img{
+    width: 100%;
+    
+}
+.carte p{
+    font-size: 20px;
+    font-family: sans-serif;
+    color: white;
+}
+.carte span{
+    color: blue;
+}
+button{
+    padding: 8px;
+    border-radius: 15px;
+    margin-left: 230px;
+    background-color: blue;
+    border: none;
+    color: white;
+
+}
+.for{
+    display: flex;
+    flex-direction: column;
+}
+form{
+    width: 300px;
+    margin: 10px;
+    background-color: rgb(207, 203, 203);
+    padding: 15px;
+    
+    
+}
+.formulaire{
+    height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+input,textarea{
+    padding: 8px;
+    border-radius: 12px;
+    border: none;
+    
+}
+textarea{
+    height: 100px;
+}
+label{
+    color: white;
+    margin-top: 15px;
+}
